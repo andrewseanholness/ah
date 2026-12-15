@@ -95,6 +95,8 @@
         .luxury-card:hover { border-color: rgba(254,209,0,0.4); transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.6), 0 0 20px rgba(0,155,58,0.1); }
         .gold-glow { text-shadow: 0 0 30px rgba(254,209,0,0.3); }
         .green-glow { text-shadow: 0 0 30px rgba(0,155,58,0.3); }
+        .jamaican-divider { background: linear-gradient(90deg, transparent, #009b3a, #fed100, #009b3a, transparent); }
+        .stat-pill { background: linear-gradient(180deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.01) 100%); border: 1px solid rgba(255,255,255,0.08); }
     </style>
 </head>
 <body class="font-sans min-h-screen flex flex-col overflow-x-hidden selection:bg-jgold selection:text-jblack">
@@ -111,6 +113,7 @@
             
             <div class="hidden md:flex items-center gap-10">
                 <a href="#home" onclick="scrollToSection('ventures')" class="text-xs font-semibold text-gray-300 hover:text-jgold transition-colors uppercase tracking-widest cursor-pointer">Ventures</a>
+                <a href="#home" onclick="scrollToSection('approach')" class="text-xs font-semibold text-gray-300 hover:text-jgold transition-colors uppercase tracking-widest cursor-pointer">Approach</a>
                 <a href="#home" onclick="scrollToSection('about')" class="text-xs font-semibold text-gray-300 hover:text-jgold transition-colors uppercase tracking-widest cursor-pointer">Expertise</a>
                 <button onclick="scrollToContact()" class="text-xs font-bold text-jblack bg-gradient-to-r from-jgold to-yellow-400 px-6 py-2.5 rounded hover:opacity-95 transition-all shadow-[0_0_20px_rgba(254,209,0,0.25)] uppercase tracking-widest">Inquire</button>
             </div>
@@ -122,6 +125,7 @@
         <!-- Mobile Menu -->
         <div class="md:hidden hidden absolute top-full left-0 w-full bg-jgray border-b border-white/10 p-6 flex-col gap-6 shadow-2xl">
             <a href="#home" onclick="scrollToSection('ventures'); toggleMobileMenu();" class="text-xs font-semibold text-gray-300 uppercase tracking-widest">Ventures</a>
+            <a href="#home" onclick="scrollToSection('approach'); toggleMobileMenu();" class="text-xs font-semibold text-gray-300 uppercase tracking-widest">Approach</a>
             <a href="#home" onclick="scrollToSection('about'); toggleMobileMenu();" class="text-xs font-semibold text-gray-300 uppercase tracking-widest">Expertise</a>
             <button onclick="scrollToContact(); toggleMobileMenu();" class="text-xs font-bold text-jblack bg-jgold px-6 py-3 rounded uppercase tracking-widest w-full">Inquire</button>
         </div>
@@ -168,6 +172,26 @@
                             Book Consultation <i class="fas fa-arrow-right ml-2 text-jgold group-hover:translate-x-1 transition-transform"></i>
                         </button>
                     </div>
+
+                    <!-- Executive Proof & Highlights Bar -->
+                    <div class="mt-16 pt-10 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                        <div class="stat-pill rounded-xl p-4 text-center">
+                            <div class="font-display text-2xl sm:text-3xl font-black text-jgold mb-1">10+ Yrs</div>
+                            <div class="text-[11px] uppercase tracking-widest text-gray-400 font-semibold">Tech, QA &amp; Ops</div>
+                        </div>
+                        <div class="stat-pill rounded-xl p-4 text-center">
+                            <div class="font-display text-2xl sm:text-3xl font-black text-white mb-1">11+</div>
+                            <div class="text-[11px] uppercase tracking-widest text-gray-400 font-semibold">Specialized Offerings</div>
+                        </div>
+                        <div class="stat-pill rounded-xl p-4 text-center">
+                            <div class="font-display text-2xl sm:text-3xl font-black text-jgreen mb-1">1-on-1</div>
+                            <div class="text-[11px] uppercase tracking-widest text-gray-400 font-semibold">Direct Builder Access</div>
+                        </div>
+                        <div class="stat-pill rounded-xl p-4 text-center">
+                            <div class="font-display text-2xl sm:text-3xl font-black text-white mb-1">MTL &amp; Global</div>
+                            <div class="text-[11px] uppercase tracking-widest text-gray-400 font-semibold">Remote &amp; On-Site</div>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -178,92 +202,202 @@
                         <div>
                             <span class="text-xs font-bold text-jgold uppercase tracking-widest mb-3 block">The Ecosystem</span>
                             <h2 class="font-display text-3xl md:text-5xl font-black text-white">The Matrix.</h2>
-                            <p class="text-gray-400 font-light text-lg mt-2">Sophisticated solutions across multiple digital verticals.</p>
+                            <p class="text-gray-400 font-light text-lg mt-2 max-w-2xl">Every venture below is engineered and operated directly by me—spanning enterprise software, AI systems, executive branding, and trusted hands-on local care.</p>
                         </div>
-                        <div class="text-xs font-bold text-gray-500 uppercase tracking-widest">Select a division</div>
+                        <div class="text-xs font-bold text-jgreen uppercase tracking-widest border border-jgreen/30 bg-jgreen/10 px-4 py-2 rounded-full self-start md:self-auto">Select a division to explore</div>
                     </div>
 
                     <!-- Enterprise Solutions -->
-                    <div class="mb-20">
+                    <div class="mb-24">
                         <h3 class="text-xs font-bold text-jgold uppercase tracking-widest mb-8 flex items-center gap-4">
-                            <span class="w-8 h-[1px] bg-jgold"></span> Enterprise Solutions
+                            <span class="w-8 h-[1px] bg-jgold"></span> Enterprise &amp; Digital Solutions
                         </h3>
-                        <div class="grid md:grid-cols-3 gap-6">
+                        <div class="grid md:grid-cols-2 gap-6">
                             <!-- MoonMedia -->
-                            <div class="luxury-card p-8 rounded-xl flex flex-col group relative overflow-hidden">
-                                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-purple-500 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                                <div class="w-12 h-12 rounded-lg bg-purple-950/50 border border-purple-500/30 flex items-center justify-center text-purple-400 text-xl mb-8 group-hover:scale-110 transition-transform">
-                                    <i class="fas fa-layer-group"></i>
+                            <div class="luxury-card p-8 sm:p-9 rounded-2xl flex flex-col group relative overflow-hidden">
+                                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-purple-500 to-transparent opacity-60 group-hover:opacity-100 transition-opacity"></div>
+                                <div class="flex items-start justify-between gap-4 mb-6">
+                                    <div class="w-13 h-13 w-12 h-12 rounded-xl bg-purple-950/60 border border-purple-500/30 flex items-center justify-center text-purple-400 text-xl group-hover:scale-110 transition-transform">
+                                        <i class="fas fa-layer-group"></i>
+                                    </div>
+                                    <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20">Flagship Digital Agency</span>
                                 </div>
                                 <div class="flex-grow">
                                     <h4 class="font-display text-2xl font-bold text-white mb-3">MoonMedia Creative</h4>
-                                    <p class="text-gray-400 text-sm leading-relaxed mb-8">Premium web architecture, UI/UX design, and brand identity systems for modern enterprises.</p>
+                                    <p class="text-gray-300 text-sm leading-relaxed mb-6">Full-service web design and brand architecture built to turn visitors into paying clients. I design bespoke, blazing-fast digital storefronts that make ambitious businesses look unmistakable in their market.</p>
+                                    <ul class="space-y-2.5 text-xs text-gray-400 mb-6">
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-purple-400 mt-0.5"></i><span><strong class="text-gray-200">Custom Web Architecture:</strong> High-speed Next.js, React &amp; conversion-first landing pages.</span></li>
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-purple-400 mt-0.5"></i><span><strong class="text-gray-200">Brand Identity &amp; UI/UX:</strong> Cohesive typography, visual systems, and mobile-first layouts.</span></li>
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-purple-400 mt-0.5"></i><span><strong class="text-gray-200">Search &amp; AI Visibility:</strong> Technical SEO, structured schema, and local ranking optimization.</span></li>
+                                    </ul>
+                                    <div class="flex flex-wrap gap-2 mb-8">
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">Next.js / UI Design</span>
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">Brand Systems</span>
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">Technical SEO</span>
+                                    </div>
                                 </div>
-                                <a href="https://moonmediacreative.info" target="_blank" class="text-xs font-bold text-white uppercase tracking-widest flex items-center gap-2 group/link">
-                                    View Agency <i class="fas fa-arrow-right text-purple-400 group-hover/link:translate-x-1 transition-transform"></i>
+                                <a href="https://moonmediacreative.info" target="_blank" class="pt-5 border-t border-white/10 text-xs font-bold text-white uppercase tracking-widest flex items-center justify-between group/link">
+                                    <span>View Agency Portfolio</span>
+                                    <i class="fas fa-arrow-right text-purple-400 group-hover/link:translate-x-1 transition-transform"></i>
                                 </a>
                             </div>
 
                             <!-- yourAIoffice -->
-                            <div class="luxury-card p-8 rounded-xl flex flex-col group relative overflow-hidden">
-                                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-jgold to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                                <div class="w-12 h-12 rounded-lg bg-yellow-950/50 border border-jgold/30 flex items-center justify-center text-jgold text-xl mb-8 group-hover:scale-110 transition-transform">
-                                    <i class="fas fa-microchip"></i>
+                            <div class="luxury-card p-8 sm:p-9 rounded-2xl flex flex-col group relative overflow-hidden">
+                                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-jgold to-transparent opacity-60 group-hover:opacity-100 transition-opacity"></div>
+                                <div class="flex items-start justify-between gap-4 mb-6">
+                                    <div class="w-12 h-12 rounded-xl bg-yellow-950/60 border border-jgold/30 flex items-center justify-center text-jgold text-xl group-hover:scale-110 transition-transform">
+                                        <i class="fas fa-microchip"></i>
+                                    </div>
+                                    <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-jgold/10 text-jgold border border-jgold/25">AI &amp; Workflow Automation</span>
                                 </div>
                                 <div class="flex-grow">
                                     <h4 class="font-display text-2xl font-bold text-white mb-3">yourAIoffice.ca</h4>
-                                    <p class="text-gray-400 text-sm leading-relaxed mb-8">Bespoke AI integration and workflow automation to drastically scale operational efficiency.</p>
+                                    <p class="text-gray-300 text-sm leading-relaxed mb-6">Practical artificial intelligence that eliminates repetitive admin work and scales output without adding headcount. I audit your daily bottlenecks and build custom automated pipelines that run 24/7.</p>
+                                    <ul class="space-y-2.5 text-xs text-gray-400 mb-6">
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-jgold mt-0.5"></i><span><strong class="text-gray-200">24/7 AI Agents &amp; Assistants:</strong> Instant lead capture, FAQ support, and appointment booking.</span></li>
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-jgold mt-0.5"></i><span><strong class="text-gray-200">End-to-End Automation:</strong> Connect CRMs, email sequences, invoicing, and internal reporting.</span></li>
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-jgold mt-0.5"></i><span><strong class="text-gray-200">Executive AI Strategy:</strong> Tailored tool stacks and staff training built for real ROI.</span></li>
+                                    </ul>
+                                    <div class="flex flex-wrap gap-2 mb-8">
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">AI Chatbots</span>
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">CRM Pipelines</span>
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">Process Automation</span>
+                                    </div>
                                 </div>
-                                <a href="https://youraioffice.ca" target="_blank" class="text-xs font-bold text-white uppercase tracking-widest flex items-center gap-2 group/link">
-                                    Explore AI <i class="fas fa-arrow-right text-jgold group-hover/link:translate-x-1 transition-transform"></i>
+                                <a href="https://youraioffice.ca" target="_blank" class="pt-5 border-t border-white/10 text-xs font-bold text-white uppercase tracking-widest flex items-center justify-between group/link">
+                                    <span>Explore AI Solutions</span>
+                                    <i class="fas fa-arrow-right text-jgold group-hover/link:translate-x-1 transition-transform"></i>
                                 </a>
                             </div>
 
                             <!-- Landing Block -->
-                            <div class="luxury-card p-8 rounded-xl flex flex-col group relative overflow-hidden">
-                                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-jgreen to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                                <div class="w-12 h-12 rounded-lg bg-emerald-950/50 border border-jgreen/30 flex items-center justify-center text-jgreen text-xl mb-8 group-hover:scale-110 transition-transform">
-                                    <i class="fab fa-ethereum"></i>
+                            <div class="luxury-card p-8 sm:p-9 rounded-2xl flex flex-col group relative overflow-hidden">
+                                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-jgreen to-transparent opacity-60 group-hover:opacity-100 transition-opacity"></div>
+                                <div class="flex items-start justify-between gap-4 mb-6">
+                                    <div class="w-12 h-12 rounded-xl bg-emerald-950/60 border border-jgreen/30 flex items-center justify-center text-jgreen text-xl group-hover:scale-110 transition-transform">
+                                        <i class="fab fa-ethereum"></i>
+                                    </div>
+                                    <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-jgreen/15 text-emerald-400 border border-jgreen/30">Web3 • From $150 Flat</span>
                                 </div>
                                 <div class="flex-grow">
                                     <h4 class="font-display text-2xl font-bold text-white mb-3">Landing Block</h4>
-                                    <p class="text-gray-400 text-sm leading-relaxed mb-8">High-performance Web3 development. From smart contracts to decentralized application interfaces.</p>
+                                    <p class="text-gray-300 text-sm leading-relaxed mb-6">High-converting Web3 frontends engineered for crypto founders, token launches, and decentralized protocols. Built to inspire investor confidence with rapid deployment when launch windows are tight.</p>
+                                    <ul class="space-y-2.5 text-xs text-gray-400 mb-6">
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-jgreen mt-0.5"></i><span><strong class="text-gray-200">24-Hour Rapid Launches:</strong> High-impact presale, IDO, and tokenomics landing pages.</span></li>
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-jgreen mt-0.5"></i><span><strong class="text-gray-200">Wallet &amp; Contract Integration:</strong> Clean Ethers.js &amp; WalletConnect dApp interfaces.</span></li>
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-jgreen mt-0.5"></i><span><strong class="text-gray-200">Multi-Chain Ready:</strong> Experienced across Ethereum, BSC, and Solana ecosystems.</span></li>
+                                    </ul>
+                                    <div class="flex flex-wrap gap-2 mb-8">
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">Token Launches</span>
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">dApp UI</span>
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">ETH / BSC / SOL</span>
+                                    </div>
                                 </div>
-                                <button onclick="navigate('blockchain')" class="text-left text-xs font-bold text-white uppercase tracking-widest flex items-center gap-2 group/link">
-                                    Enter Web3 <i class="fas fa-arrow-right text-jgreen group-hover/link:translate-x-1 transition-transform"></i>
+                                <button onclick="navigate('blockchain')" class="pt-5 border-t border-white/10 text-left text-xs font-bold text-white uppercase tracking-widest flex items-center justify-between group/link">
+                                    <span>View Web3 Packages</span>
+                                    <i class="fas fa-arrow-right text-jgreen group-hover/link:translate-x-1 transition-transform"></i>
                                 </button>
+                            </div>
+
+                            <!-- ReadyMadeApp -->
+                            <div class="luxury-card p-8 sm:p-9 rounded-2xl flex flex-col group relative overflow-hidden">
+                                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-[#ff5733] to-transparent opacity-60 group-hover:opacity-100 transition-opacity"></div>
+                                <div class="flex items-start justify-between gap-4 mb-6">
+                                    <div class="w-12 h-12 rounded-xl bg-[#ff5733]/15 border border-[#ff5733]/30 flex items-center justify-center text-[#ff5733] text-xl group-hover:scale-110 transition-transform">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                    <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-[#ff5733]/15 text-[#ff866b] border border-[#ff5733]/30">From $199 Lifetime</span>
+                                </div>
+                                <div class="flex-grow">
+                                    <h4 class="font-display text-2xl font-bold text-white mb-3">ReadyMadeApp</h4>
+                                    <p class="text-gray-300 text-sm leading-relaxed mb-6">No cookie-cutter templates. I build 100% unique mobile backends and custom operational software engineered around your exact pricing, taxes, and daily workflow—for solo operators and growing teams alike.</p>
+                                    <ul class="space-y-2.5 text-xs text-gray-400 mb-6">
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-[#ff5733] mt-0.5"></i><span><strong class="text-gray-200">Built for the Little Guy:</strong> Private pocket backend apps starting at $199 one-time—yours to own on your device.</span></li>
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-[#ff5733] mt-0.5"></i><span><strong class="text-gray-200">Calendar Sync &amp; Custom Alerts:</strong> Syncs directly to Apple/Google calendars with custom appointment reminders &amp; 1-tap SMS receipts.</span></li>
+                                        <li class="flex items-start gap-2.5"><i class="fas fa-check text-[#ff5733] mt-0.5"></i><span><strong class="text-gray-200">Enterprise Scale:</strong> Custom CRMs, inventory trackers, job quoting tools, and executive dashboards.</span></li>
+                                    </ul>
+                                    <div class="flex flex-wrap gap-2 mb-8">
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">Custom Web &amp; Mobile Apps</span>
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">Replace Spreadsheets</span>
+                                        <span class="text-[10px] font-semibold px-2.5 py-1 rounded bg-white/5 text-gray-300 border border-white/10">Fast Turnaround</span>
+                                    </div>
+                                </div>
+                                <a href="readymadeapp.html" class="pt-5 border-t border-white/10 text-xs font-bold text-white uppercase tracking-widest flex items-center justify-between group/link">
+                                    <span>Test Live App Simulator</span>
+                                    <i class="fas fa-arrow-right text-[#ff5733] group-hover/link:translate-x-1 transition-transform"></i>
+                                </a>
                             </div>
                         </div>
                     </div>
 
                     <!-- Professional Growth -->
-                    <div class="mb-20">
-                        <h3 class="text-xs font-bold text-gray-400 uppercase tracking-widest mb-8 flex items-center gap-4">
-                            <span class="w-8 h-[1px] bg-gray-600"></span> Executive Services
+                    <div class="mb-24">
+                        <h3 class="text-xs font-bold text-gray-300 uppercase tracking-widest mb-8 flex items-center gap-4">
+                            <span class="w-8 h-[1px] bg-jgold"></span> Executive &amp; Career Acceleration
                         </h3>
                         <div class="grid md:grid-cols-3 gap-6">
                             <!-- CV Generation -->
-                            <div class="luxury-card p-8 rounded-xl flex flex-col group">
-                                <div class="text-jgold text-lg mb-6 group-hover:scale-110 transition-transform"><i class="fas fa-file-signature"></i></div>
-                                <h4 class="font-display text-xl font-bold text-white mb-3">CV Architecture ($30)</h4>
-                                <p class="text-gray-400 text-sm leading-relaxed mb-8 flex-grow">ATS-optimized, masterfully copywritten professional resumes designed for executive placements.</p>
-                                <button onclick="navigate('cv')" class="text-left text-xs font-bold text-gray-400 uppercase tracking-widest hover:text-white transition-colors">View Details</button>
+                            <div class="luxury-card p-8 rounded-2xl flex flex-col group">
+                                <div class="flex items-center justify-between mb-6">
+                                    <div class="w-11 h-11 rounded-lg bg-jgold/10 border border-jgold/30 flex items-center justify-center text-jgold text-lg group-hover:scale-110 transition-transform">
+                                        <i class="fas fa-file-signature"></i>
+                                    </div>
+                                    <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-jgold/10 text-jgold border border-jgold/25">$30 Flat Rate</span>
+                                </div>
+                                <h4 class="font-display text-xl font-bold text-white mb-3">CV Architecture</h4>
+                                <p class="text-gray-300 text-sm leading-relaxed mb-5">Your career story rebuilt from the ground up to pass automated screening bots and command instant respect from decision-makers.</p>
+                                <ul class="space-y-2 text-xs text-gray-400 mb-8 flex-grow">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-jgold mt-0.5"></i><span>ATS keyword &amp; parser optimization</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-jgold mt-0.5"></i><span>Metric-driven executive copywriting</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-jgold mt-0.5"></i><span>Modern, high-legibility layout design</span></li>
+                                </ul>
+                                <button onclick="navigate('cv')" class="pt-4 border-t border-white/10 text-left text-xs font-bold text-white uppercase tracking-widest flex items-center justify-between group/link hover:text-jgold transition-colors">
+                                    <span>View CV Details</span>
+                                    <i class="fas fa-arrow-right text-jgold group-hover/link:translate-x-1 transition-transform"></i>
+                                </button>
                             </div>
                             
                             <!-- Launchpad -->
-                            <div class="luxury-card p-8 rounded-xl flex flex-col group">
-                                <div class="text-jgreen text-lg mb-6 group-hover:scale-110 transition-transform"><i class="fas fa-rocket"></i></div>
+                            <div class="luxury-card p-8 rounded-2xl flex flex-col group">
+                                <div class="flex items-center justify-between mb-6">
+                                    <div class="w-11 h-11 rounded-lg bg-jgreen/15 border border-jgreen/30 flex items-center justify-center text-jgreen text-lg group-hover:scale-110 transition-transform">
+                                        <i class="fas fa-rocket"></i>
+                                    </div>
+                                    <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-jgreen/15 text-emerald-400 border border-jgreen/30">Turn-Key Setup</span>
+                                </div>
                                 <h4 class="font-display text-xl font-bold text-white mb-3">Consultant Launchpad</h4>
-                                <p class="text-gray-400 text-sm leading-relaxed mb-8 flex-grow">A turn-key digital infrastructure package for professionals pivoting into high-ticket consulting.</p>
-                                <button onclick="navigate('launchpad')" class="text-left text-xs font-bold text-gray-400 uppercase tracking-widest hover:text-white transition-colors">View Details</button>
+                                <p class="text-gray-300 text-sm leading-relaxed mb-5">Everything you need to pivot from employee to independent consultant with legitimate, client-ready infrastructure in days.</p>
+                                <ul class="space-y-2 text-xs text-gray-400 mb-8 flex-grow">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-jgreen mt-0.5"></i><span>Custom domain &amp; Google Workspace email</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-jgreen mt-0.5"></i><span>Fast, high-converting Next.js landing page</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-jgreen mt-0.5"></i><span>Integrated Calendly booking &amp; Stripe billing</span></li>
+                                </ul>
+                                <button onclick="navigate('launchpad')" class="pt-4 border-t border-white/10 text-left text-xs font-bold text-white uppercase tracking-widest flex items-center justify-between group/link hover:text-jgreen transition-colors">
+                                    <span>Explore Launchpad</span>
+                                    <i class="fas fa-arrow-right text-jgreen group-hover/link:translate-x-1 transition-transform"></i>
+                                </button>
                             </div>
 
                             <!-- Digital Footprint Polish -->
-                            <div class="luxury-card p-8 rounded-xl flex flex-col group">
-                                <div class="text-jgold text-lg mb-6 group-hover:scale-110 transition-transform"><i class="fas fa-fingerprint"></i></div>
+                            <div class="luxury-card p-8 rounded-2xl flex flex-col group">
+                                <div class="flex items-center justify-between mb-6">
+                                    <div class="w-11 h-11 rounded-lg bg-jgold/10 border border-jgold/30 flex items-center justify-center text-jgold text-lg group-hover:scale-110 transition-transform">
+                                        <i class="fas fa-fingerprint"></i>
+                                    </div>
+                                    <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-jgold/10 text-jgold border border-jgold/25">Personal Authority</span>
+                                </div>
                                 <h4 class="font-display text-xl font-bold text-white mb-3">Digital SEO Polish</h4>
-                                <p class="text-gray-400 text-sm leading-relaxed mb-8 flex-grow">Curation of your personal search results, LinkedIn optimization, and bespoke micro-site creation.</p>
-                                <button onclick="navigate('footprint')" class="text-left text-xs font-bold text-gray-400 uppercase tracking-widest hover:text-white transition-colors">View Details</button>
+                                <p class="text-gray-300 text-sm leading-relaxed mb-5">Control what executives, recruiters, and high-ticket clients see the moment they Google your name or inspect your profile.</p>
+                                <ul class="space-y-2 text-xs text-gray-400 mb-8 flex-grow">
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-jgold mt-0.5"></i><span>Full LinkedIn headline, bio &amp; banner overhaul</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-jgold mt-0.5"></i><span>Custom personal micro-site (yourname.com)</span></li>
+                                    <li class="flex items-start gap-2"><i class="fas fa-check text-jgold mt-0.5"></i><span>Search indexation &amp; reputation curation</span></li>
+                                </ul>
+                                <button onclick="navigate('footprint')" class="pt-4 border-t border-white/10 text-left text-xs font-bold text-white uppercase tracking-widest flex items-center justify-between group/link hover:text-jgold transition-colors">
+                                    <span>View SEO Polish</span>
+                                    <i class="fas fa-arrow-right text-jgold group-hover/link:translate-x-1 transition-transform"></i>
+                                </button>
                             </div>
                         </div>
                     </div>
@@ -271,59 +405,145 @@
                     <!-- Niche & Community -->
                     <div>
                         <h3 class="text-xs font-bold text-jgreen uppercase tracking-widest mb-8 flex items-center gap-4">
-                            <span class="w-8 h-[1px] bg-jgreen"></span> Niche & Community
+                            <span class="w-8 h-[1px] bg-jgreen"></span> Education &amp; Local Montreal Services
                         </h3>
                         <div class="grid md:grid-cols-2 gap-6">
                             <!-- Crypto Education -->
-                            <div class="luxury-card p-8 rounded-xl flex items-center gap-6 group">
-                                <div class="w-16 h-16 rounded border border-gray-800 flex items-center justify-center shrink-0 group-hover:border-jgold transition-colors">
-                                    <i class="fas fa-chart-line text-xl text-jgold"></i>
-                                </div>
+                            <div class="luxury-card p-8 rounded-2xl flex flex-col justify-between group">
                                 <div>
-                                    <h4 class="font-display text-lg font-bold text-white mb-1">Crypto Futures Blueprint</h4>
-                                    <p class="text-gray-400 text-sm mb-3">Elite leverage trading education.</p>
-                                    <a href="https://www.cryptofuturesblueprint.com" target="_blank" class="text-xs font-bold text-jgold uppercase tracking-widest hover:underline">Access Platform</a>
+                                    <div class="flex items-start justify-between gap-4 mb-5">
+                                        <div class="w-14 h-14 rounded-xl bg-jgold/10 border border-jgold/30 flex items-center justify-center shrink-0 group-hover:border-jgold transition-colors">
+                                            <i class="fas fa-chart-line text-xl text-jgold"></i>
+                                        </div>
+                                        <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-jgold/10 text-jgold border border-jgold/25">Trading Education</span>
+                                    </div>
+                                    <h4 class="font-display text-xl font-bold text-white mb-2">Crypto Futures Blueprint</h4>
+                                    <p class="text-gray-300 text-sm leading-relaxed mb-5">Structured, no-hype leverage trading education focused on disciplined execution, risk management, and repeatable market frameworks.</p>
+                                    <ul class="space-y-2 text-xs text-gray-400 mb-6">
+                                        <li class="flex items-start gap-2"><i class="fas fa-check text-jgold mt-0.5"></i><span>Position sizing, stop-loss rules &amp; capital preservation</span></li>
+                                        <li class="flex items-start gap-2"><i class="fas fa-check text-jgold mt-0.5"></i><span>Step-by-step futures charts, setups &amp; trading psychology</span></li>
+                                    </ul>
                                 </div>
+                                <a href="https://www.cryptofuturesblueprint.com" target="_blank" class="pt-4 border-t border-white/10 text-xs font-bold text-jgold uppercase tracking-widest flex items-center justify-between group/link">
+                                    <span>Access Trading Platform</span>
+                                    <i class="fas fa-arrow-right group-hover/link:translate-x-1 transition-transform"></i>
+                                </a>
                             </div>
                             
                             <!-- Local Services (CSL) -->
-                            <div class="luxury-card p-8 rounded-xl flex items-center gap-6 group">
-                                <div class="w-16 h-16 rounded border border-jgreen/30 flex items-center justify-center shrink-0 group-hover:border-jgreen transition-colors">
-                                    <i class="fas fa-hands-helping text-xl text-jgreen"></i>
-                                </div>
+                            <div class="luxury-card p-8 rounded-2xl flex flex-col justify-between group">
                                 <div>
-                                    <h4 class="font-display text-lg font-bold text-white mb-1">CSL Local Aide & Labor</h4>
-                                    <p class="text-gray-400 text-sm mb-3">Reliable home assistance, odd jobs, and handyman labor in Cote Saint-Luc.</p>
-                                    <a href="csl.html" class="text-xs font-bold text-jgreen uppercase tracking-widest hover:underline">View Services</a>
+                                    <div class="flex items-start justify-between gap-4 mb-5">
+                                        <div class="w-14 h-14 rounded-xl bg-jgreen/15 border border-jgreen/30 flex items-center justify-center shrink-0 group-hover:border-jgreen transition-colors">
+                                            <i class="fas fa-hands-helping text-xl text-jgreen"></i>
+                                        </div>
+                                        <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-jgreen/15 text-emerald-400 border border-jgreen/30">CSL • NDG • Hampstead</span>
+                                    </div>
+                                    <h4 class="font-display text-xl font-bold text-white mb-2">CSL Local Aide &amp; Labor</h4>
+                                    <p class="text-gray-300 text-sm leading-relaxed mb-5">Friendly, dependable local help right in my neighborhood for seniors, the less mobile, and busy residents who need an extra pair of trustworthy hands.</p>
+                                    <ul class="space-y-2 text-xs text-gray-400 mb-6">
+                                        <li class="flex items-start gap-2"><i class="fas fa-check text-jgreen mt-0.5"></i><span>Odd jobs, IKEA assembly, heavy lifting &amp; junk haul-out</span></li>
+                                        <li class="flex items-start gap-2"><i class="fas fa-check text-jgreen mt-0.5"></i><span>Patient tech support, heavy groceries, cooking &amp; companionship</span></li>
+                                    </ul>
                                 </div>
+                                <a href="csl.html" class="pt-4 border-t border-white/10 text-xs font-bold text-jgreen uppercase tracking-widest flex items-center justify-between group/link">
+                                    <span>View CSL Services</span>
+                                    <i class="fas fa-arrow-right group-hover/link:translate-x-1 transition-transform"></i>
+                                </a>
                             </div>
 
                             <!-- Montreal Handyman -->
-                            <div class="luxury-card p-8 rounded-xl flex items-center gap-6 group">
-                                <div class="w-16 h-16 rounded border border-jgold/30 flex items-center justify-center shrink-0 group-hover:border-jgold transition-colors">
-                                    <i class="fas fa-hammer text-xl text-jgold"></i>
-                                </div>
+                            <div class="luxury-card p-8 rounded-2xl flex flex-col justify-between group">
                                 <div>
-                                    <h4 class="font-display text-lg font-bold text-white mb-1">MTL Handyman</h4>
-                                    <p class="text-gray-400 text-sm mb-3">City-wide man-for-hire, furniture assembly, and heavy lifting.</p>
-                                    <a href="montrealhandyman.html" class="text-xs font-bold text-jgold uppercase tracking-widest hover:underline">View Services</a>
+                                    <div class="flex items-start justify-between gap-4 mb-5">
+                                        <div class="w-14 h-14 rounded-xl bg-jgold/10 border border-jgold/30 flex items-center justify-center shrink-0 group-hover:border-jgold transition-colors">
+                                            <i class="fas fa-hammer text-xl text-jgold"></i>
+                                        </div>
+                                        <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-jgold/10 text-jgold border border-jgold/25">West Island • MTL • Laval</span>
+                                    </div>
+                                    <h4 class="font-display text-xl font-bold text-white mb-2">Senior Handyman &amp; Assistance</h4>
+                                    <p class="text-gray-300 text-sm leading-relaxed mb-5">Kind, caring, and capable mobile handyman services tailored specifically for seniors and adult children looking out for aging parents.</p>
+                                    <ul class="space-y-2 text-xs text-gray-400 mb-6">
+                                        <li class="flex items-start gap-2"><i class="fas fa-check text-jgold mt-0.5"></i><span>Home repairs, TV/furniture setup, rearranging &amp; heavy moving</span></li>
+                                        <li class="flex items-start gap-2"><i class="fas fa-check text-jgold mt-0.5"></i><span>Errands, iPad/Wi-Fi support, gardening, leaf raking &amp; companionship</span></li>
+                                    </ul>
                                 </div>
+                                <a href="montrealhandyman.html" class="pt-4 border-t border-white/10 text-xs font-bold text-jgold uppercase tracking-widest flex items-center justify-between group/link">
+                                    <span>Explore Senior Handyman</span>
+                                    <i class="fas fa-arrow-right group-hover/link:translate-x-1 transition-transform"></i>
+                                </a>
                             </div>
 
                             <!-- Roxboro Snow Removal -->
-                            <div class="luxury-card p-8 rounded-xl flex items-center gap-6 group">
-                                <div class="w-16 h-16 rounded border border-sky-400/30 flex items-center justify-center shrink-0 group-hover:border-sky-400 transition-colors">
-                                    <i class="fas fa-snowflake text-xl text-sky-400"></i>
-                                </div>
+                            <div class="luxury-card p-8 rounded-2xl flex flex-col justify-between group">
                                 <div>
-                                    <h4 class="font-display text-lg font-bold text-white mb-1">Roxboro Snow Removal</h4>
-                                    <p class="text-gray-400 text-sm mb-3">One man, a shovel, your walkway and driveway cleared when it snows in Roxboro.</p>
-                                    <a href="roxborosnowremoval.html" class="text-xs font-bold text-sky-400 uppercase tracking-widest hover:underline">View Services</a>
+                                    <div class="flex items-start justify-between gap-4 mb-5">
+                                        <div class="w-14 h-14 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center shrink-0 group-hover:border-sky-400 transition-colors">
+                                            <i class="fas fa-snowflake text-xl text-sky-400"></i>
+                                        </div>
+                                        <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-400/30">Roxboro (H8Y &amp; H8Z)</span>
+                                    </div>
+                                    <h4 class="font-display text-xl font-bold text-white mb-2">Roxboro Snow Removal</h4>
+                                    <p class="text-gray-300 text-sm leading-relaxed mb-5">&ldquo;One man, a shovel, your walkway when it snows.&rdquo; Careful hand-shoveled winter clearing that protects steps and pavers—with no forced contracts.</p>
+                                    <ul class="space-y-2 text-xs text-gray-400 mb-6">
+                                        <li class="flex items-start gap-2"><i class="fas fa-check text-sky-400 mt-0.5"></i><span>Walkways ($30–$40), Driveways ($50–$65), Both ($75–$90) or Seasonal Pass</span></li>
+                                        <li class="flex items-start gap-2"><i class="fas fa-check text-sky-400 mt-0.5"></i><span>Scheduled around your exact morning deadline + optional salting &amp; car clearing</span></li>
+                                    </ul>
                                 </div>
+                                <a href="roxborosnowremoval.html" class="pt-4 border-t border-white/10 text-xs font-bold text-sky-400 uppercase tracking-widest flex items-center justify-between group/link">
+                                    <span>View Rates &amp; Book Route</span>
+                                    <i class="fas fa-arrow-right group-hover/link:translate-x-1 transition-transform"></i>
+                                </a>
                             </div>
                         </div>
                     </div>
 
+                </div>
+            </section>
+
+            <!-- Signature Approach / Why Work With Andrew -->
+            <section id="approach" class="py-24 px-6 lg:px-10 border-t border-white/10 bg-[#080808] relative overflow-hidden">
+                <div class="absolute left-1/2 top-0 -translate-x-1/2 w-[700px] h-[1px] jamaican-divider opacity-70"></div>
+                <div class="max-w-7xl mx-auto">
+                    <div class="text-center max-w-3xl mx-auto mb-16">
+                        <span class="text-xs font-bold text-jgold uppercase tracking-widest mb-3 block">The Andrew Holness Standard</span>
+                        <h2 class="font-display text-3xl md:text-5xl font-black text-white mb-4">Built Different. Delivered Directly.</h2>
+                        <p class="text-gray-400 font-light text-lg">Whether I am architecting custom software for your company or helping your family in person, the same core principles drive every single engagement.</p>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="luxury-card p-7 rounded-2xl">
+                            <div class="w-11 h-11 rounded-lg bg-jgreen/15 border border-jgreen/30 flex items-center justify-center text-jgreen text-lg mb-5">
+                                <i class="fas fa-user-check"></i>
+                            </div>
+                            <h3 class="font-display text-lg font-bold text-white mb-2">Direct Access, Zero Middlemen</h3>
+                            <p class="text-gray-400 text-xs leading-relaxed">You work straight with the strategist and builder—never passed off to junior account managers or generic outsourcing mills.</p>
+                        </div>
+
+                        <div class="luxury-card p-7 rounded-2xl">
+                            <div class="w-11 h-11 rounded-lg bg-jgold/15 border border-jgold/30 flex items-center justify-center text-jgold text-lg mb-5">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <h3 class="font-display text-lg font-bold text-white mb-2">Short Turnaround Times</h3>
+                            <p class="text-gray-400 text-xs leading-relaxed">Momentum matters. From 24-hour Web3 launches to custom apps and rapid on-site service, I execute cleanly without months of bloat.</p>
+                        </div>
+
+                        <div class="luxury-card p-7 rounded-2xl">
+                            <div class="w-11 h-11 rounded-lg bg-jgreen/15 border border-jgreen/30 flex items-center justify-center text-jgreen text-lg mb-5">
+                                <i class="fas fa-gem"></i>
+                            </div>
+                            <h3 class="font-display text-lg font-bold text-white mb-2">Luxury Polish Meets Utility</h3>
+                            <p class="text-gray-400 text-xs leading-relaxed">Great design isn't just decoration. Every layout, workflow, and line of code is crafted to build trust and drive measurable results.</p>
+                        </div>
+
+                        <div class="luxury-card p-7 rounded-2xl">
+                            <div class="w-11 h-11 rounded-lg bg-jgold/15 border border-jgold/30 flex items-center justify-center text-jgold text-lg mb-5">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3 class="font-display text-lg font-bold text-white mb-2">Uncompromising Reliability</h3>
+                            <p class="text-gray-400 text-xs leading-relaxed">Rooted in QA precision and real-world business ownership—showing up on time, communicating clearly, and standing behind my work.</p>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -338,16 +558,21 @@
                             <h2 class="font-display text-3xl md:text-5xl font-black text-white mb-8">Technical Architect.<br><span class="text-gray-500">Business Strategist.</span></h2>
                             <div class="space-y-6 text-gray-400 font-light text-lg leading-relaxed mb-10">
                                 <p>In the modern market, existence isn't enough. Businesses require digital infrastructure that converts, automates, and scales with zero friction.</p>
-                                <p>Operating out of <strong class="text-white font-normal">Montreal, Quebec</strong>, I bridge the gap between high-end aesthetic design and rigorous technical engineering. From Next.js architectures to robust AI integrations, I build systems that put brands ahead of their competition globally.</p>
+                                <p>Operating out of <strong class="text-white font-normal">Montreal, Quebec</strong>, I bridge the gap between high-end aesthetic design, practical software engineering, and real-world problem solving. From custom business apps and AI automation to Web3 platforms and hands-on community services, I build reliable solutions that make life and business run smoother.</p>
+                            </div>
+
+                            <!-- Personal Philosophy Callout -->
+                            <div class="p-6 rounded-xl bg-black/60 border-l-2 border-l-jgold border border-white/10 mb-10">
+                                <p class="text-sm text-gray-300 italic leading-relaxed">&ldquo;Whether it's engineering a custom app from scratch, automating an office with AI, or clearing a neighbor's steps before sunrise—if my name is on it, it gets done right.&rdquo;</p>
                             </div>
 
                             <div class="grid grid-cols-2 sm:grid-cols-3 gap-y-8 gap-x-4">
-                                <div><div class="text-xs font-bold text-gray-600 uppercase tracking-widest mb-2">Core</div><div class="text-sm text-white font-medium">Next.js / React</div></div>
-                                <div><div class="text-xs font-bold text-gray-600 uppercase tracking-widest mb-2">Design</div><div class="text-sm text-white font-medium">UI/UX Systems</div></div>
-                                <div><div class="text-xs font-bold text-gray-600 uppercase tracking-widest mb-2">Web3</div><div class="text-sm text-white font-medium">Smart Contracts</div></div>
-                                <div><div class="text-xs font-bold text-gray-600 uppercase tracking-widest mb-2">Logic</div><div class="text-sm text-white font-medium">AI Automation</div></div>
-                                <div><div class="text-xs font-bold text-gray-600 uppercase tracking-widest mb-2">Growth</div><div class="text-sm text-white font-medium">Technical SEO</div></div>
-                                <div><div class="text-xs font-bold text-gray-600 uppercase tracking-widest mb-2">Strategy</div><div class="text-sm text-white font-medium">Brand Dev</div></div>
+                                <div><div class="text-xs font-bold text-jgold uppercase tracking-widest mb-2">Core Stack</div><div class="text-sm text-white font-medium">Next.js / React / Apps</div></div>
+                                <div><div class="text-xs font-bold text-jgreen uppercase tracking-widest mb-2">Design</div><div class="text-sm text-white font-medium">Luxury UI/UX Systems</div></div>
+                                <div><div class="text-xs font-bold text-jgold uppercase tracking-widest mb-2">Web3</div><div class="text-sm text-white font-medium">dApps &amp; Smart Contracts</div></div>
+                                <div><div class="text-xs font-bold text-jgreen uppercase tracking-widest mb-2">Logic</div><div class="text-sm text-white font-medium">AI &amp; Workflow Automation</div></div>
+                                <div><div class="text-xs font-bold text-jgold uppercase tracking-widest mb-2">Growth</div><div class="text-sm text-white font-medium">Google &amp; AI Search SEO</div></div>
+                                <div><div class="text-xs font-bold text-jgreen uppercase tracking-widest mb-2">Operations</div><div class="text-sm text-white font-medium">QA &amp; Local Services</div></div>
                             </div>
                         </div>
 
@@ -361,29 +586,29 @@
                                         <div class="w-1.5 h-1.5 bg-jgreen rounded-full"></div>
                                     </div>
                                     <div class="text-xs font-bold text-jgreen uppercase tracking-widest mb-1">2022 — Present</div>
-                                    <h4 class="font-display text-xl font-bold text-white mb-2">Founder & Technical Director</h4>
-                                    <p class="text-sm text-gray-400 font-light">MoonMedia Creative & yourAIoffice.ca. Architecting scalable web applications, Web3 platforms, and implementing enterprise AI automation.</p>
+                                    <h4 class="font-display text-xl font-bold text-white mb-2">Founder &amp; Technical Director</h4>
+                                    <p class="text-sm text-gray-400 font-light leading-relaxed">Leading MoonMedia Creative, yourAIoffice.ca, ReadyMadeApp, and LandingBlock—while operating dedicated senior assistance and seasonal care services across Montreal and the West Island.</p>
                                 </div>
 
                                 <div class="relative pl-12 group">
-                                    <div class="absolute left-0 top-1.5 w-8 h-8 rounded bg-jblack border border-borderGray flex items-center justify-center group-hover:border-gray-500 transition-colors z-10"></div>
+                                    <div class="absolute left-0 top-1.5 w-8 h-8 rounded bg-jblack border border-borderGray flex items-center justify-center group-hover:border-jgold transition-colors z-10"></div>
                                     <div class="text-xs font-bold text-gray-500 uppercase tracking-widest mb-1">2019 — 2022</div>
                                     <h4 class="font-display text-xl font-bold text-white mb-2">Independent Business Owner</h4>
-                                    <p class="text-sm text-gray-400 font-light">Ivy's Locker. Managed full-cycle business operations, e-commerce sales, and localized client satisfaction.</p>
+                                    <p class="text-sm text-gray-400 font-light leading-relaxed">Ivy's Locker. Managed full-cycle business operations, e-commerce growth, vendor logistics, and high-touch client satisfaction.</p>
                                 </div>
 
                                 <div class="relative pl-12 group">
-                                    <div class="absolute left-0 top-1.5 w-8 h-8 rounded bg-jblack border border-borderGray flex items-center justify-center group-hover:border-gray-500 transition-colors z-10"></div>
+                                    <div class="absolute left-0 top-1.5 w-8 h-8 rounded bg-jblack border border-borderGray flex items-center justify-center group-hover:border-jgold transition-colors z-10"></div>
                                     <div class="text-xs font-bold text-gray-500 uppercase tracking-widest mb-1">2018 — 2020</div>
                                     <h4 class="font-display text-xl font-bold text-white mb-2">Production Supervisor</h4>
-                                    <p class="text-sm text-gray-400 font-light">Beast Group Inc. Optimized manufacturing efficiency and led cross-functional production teams.</p>
+                                    <p class="text-sm text-gray-400 font-light leading-relaxed">Beast Group Inc. Streamlined floor workflows, optimized manufacturing efficiency, and led cross-functional production teams under tight deadlines.</p>
                                 </div>
                                 
                                 <div class="relative pl-12 group">
-                                    <div class="absolute left-0 top-1.5 w-8 h-8 rounded bg-jblack border border-borderGray flex items-center justify-center group-hover:border-gray-500 transition-colors z-10"></div>
+                                    <div class="absolute left-0 top-1.5 w-8 h-8 rounded bg-jblack border border-borderGray flex items-center justify-center group-hover:border-jgold transition-colors z-10"></div>
                                     <div class="text-xs font-bold text-gray-500 uppercase tracking-widest mb-1">2015 — 2017</div>
                                     <h4 class="font-display text-xl font-bold text-white mb-2">Quality Assurance Specialist</h4>
-                                    <p class="text-sm text-gray-400 font-light">Keywords Studios. Executed rigorous functionality and certification testing protocols for global software releases.</p>
+                                    <p class="text-sm text-gray-400 font-light leading-relaxed">Keywords Studios. Executed rigorous functionality, regression, and certification testing protocols for major global software releases.</p>
                                 </div>
                             </div>
                         </div>
@@ -603,6 +828,7 @@
                         <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2">Area of Interest</label>
                         <select name="interest" class="w-full bg-transparent border-b border-gray-800 py-3 text-white focus:outline-none focus:border-jgold transition-colors cursor-pointer">
                             <option value="Enterprise Web Design" class="bg-jblack text-white">Enterprise Web Design (MoonMedia)</option>
+                            <option value="Custom Business Software (ReadyMadeApp)" class="bg-jblack text-white">Custom Business Apps &amp; Software (ReadyMadeApp)</option>
                             <option value="AI Automation Integration" class="bg-jblack text-white">AI Automation Integration</option>
                             <option value="Web3 Architecture" class="bg-jblack text-white">Web3 Architecture (LandingBlock)</option>
                             <option value="Executive CV Services" class="bg-jblack text-white">Executive CV Architecture ($30)</option>
@@ -636,8 +862,12 @@
                     <img src="ahlogo.png" alt="Logo" class="w-5 h-5 object-contain">
                     &copy; 2026 Andrew Holness. Engineered in Montreal.
                 </div>
-                <div class="flex gap-6">
-                    <a href="https://www.linkedin.com/in/andrewseanholness/" target="_blank" class="text-gray-500 hover:text-jgold transition-colors"><i class="fab fa-linkedin-in text-lg"></i></a>
+                <div class="flex flex-wrap justify-center items-center gap-6 text-xs font-bold uppercase tracking-widest text-gray-500">
+                    <a href="readymadeapp.html" class="hover:text-[#ff5733] transition-colors">ReadyMadeApp</a>
+                    <a href="montrealhandyman.html" class="hover:text-jgold transition-colors">MTL Handyman</a>
+                    <a href="csl.html" class="hover:text-jgreen transition-colors">CSL Aide</a>
+                    <a href="roxborosnowremoval.html" class="hover:text-sky-400 transition-colors">Roxboro Snow</a>
+                    <a href="https://www.linkedin.com/in/andrewseanholness/" target="_blank" class="text-gray-400 hover:text-jgold transition-colors"><i class="fab fa-linkedin-in text-base"></i></a>
                 </div>
             </div>
         </footer>
